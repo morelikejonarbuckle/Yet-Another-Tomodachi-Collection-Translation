@@ -27,5 +27,4 @@ I recommend not touching the Job BMG at all. That thing is very dangerous.
 ![text localization tips](https://github.com/user-attachments/assets/af0b543f-c12d-4a32-8b17-9097c4e4ed7d)
 
 
-Best of wishes!
-
+Enjoy.
